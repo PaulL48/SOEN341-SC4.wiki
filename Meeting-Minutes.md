@@ -22,15 +22,18 @@ Marlin Jayasekera, Paul Lane, Philippe Lorange, Fabrizio Rodin-Miron, Khang Zhen
 * Organize and assign tasks required for the end of Sprint 1
 * Divide and assign tasks for the start of Sprint 2
 <br/>
+
 **Accomplished Actions**<br/>
 * A list of 18 potential features were presented and briefly discussed
 * Tasks for the end of sprint 1 were identified and assigned
 * Tasks for the start of sprint 2 were decided on and assigned
 <br/>
+
 **Adjournment**<br/>
 The meeting was adjourned at 1:10pm<br/>
 Minutes submitted by Paul Lane<br/>
 <br/>
+
 **Next Meeting**<br/>
 Wednesday, February 7, 2018 at Concordia University H564
 
