@@ -2,15 +2,64 @@
 
 ###  Sprint 1
 [Meeting 1](#meeting-1) on January 19, 2018<br/>
-[Meeting 2](#meeting-2) on January 31, 2018<br/>
+[Meeting 2](#meeting-2) on January 24, 2018<br/>
+[Meeting 3](#meeting-3) on January 31, 2018<br/>
 
 ## Meeting Minutes
 
 ## Sprint 1
 
 ## Meeting 1
+**Call to Order**<br/>
+The meeting was held at 11:30pm on January 19, 2018 at Concordia University LB451.<br/>
+
+**Attendees**<br/>
+Marlin Jayasekera, Paul Lane, Philippe Lorange, Nirmal Ranghawa, Fabrizio Rodin-Miron, Rahimuz Zaman, Xing Zhao.<br/>
+
+**Open Issues**<br/>
+* Meet and introduce everyone
+* Briefly discuss previous experience and work
+* Agree on a basic framework to build the project in
+* Decide on a leader
+
+**Accomplished Actions**<br/>
+* The laravel framework was agreed upon as the back end system of the project
+* Reactjs was agreed upon as the front end framework
+* Paul Lane was decided to be the leader
+
+**Adjournment**<br/>
+The meeting was adjourned at 12:30pm<br/>
+Minutes submitted by Paul Lane<br/>
+
+**Next Meeting**<br/>
+Wednesday, January 24, 2018 at Concordia University H564
 
 ## Meeting 2
+**Call to Order**<br/>
+The meeting was held at 12:00pm on January 24, 2018 at Concordia University H564.<br/>
+
+**Attendees**<br/>
+Paul Lane, Nirmal Ranghawa, Fabrizio Rodin-Miron, Rahimuz Zaman, Xing Zhao.<br/>
+
+**Open Issues**<br/>
+* Host a github tutorial
+* Host a reactjs tutorial
+
+**Accomplished Actions**<br/>
+* How to use the github website was shown
+* How to use the github desktop app was show
+* How to create branches, commits and pull requests against issues was show
+* A tutorial on reactjs was presented by Fabrizio
+
+**Adjournment**<br/>
+The meeting was adjourned at 2:50pm<br/>
+Minutes submitted by Paul Lane<br/>
+
+**Next Meeting**<br/>
+Wednesday, January 31, 2018 at Concordia University H564
+
+
+## Meeting 3
 **Call to Order**<br/>
 The meeting was held at 12:10pm on January 31, 2018 at Concordia University H564.<br/>
 
