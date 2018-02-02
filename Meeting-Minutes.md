@@ -4,6 +4,7 @@
 [Meeting 1](#meeting-1) on January 19, 2018<br/>
 [Meeting 2](#meeting-2) on January 24, 2018<br/>
 [Meeting 3](#meeting-3) on January 31, 2018<br/>
+[Meeting 4](#meeting-4) on February 2, 2018<br/>
 
 ## Meeting Minutes
 
@@ -78,6 +79,29 @@ Marlin Jayasekera, Paul Lane, Philippe Lorange, Fabrizio Rodin-Miron, Khang Zhen
 
 **Adjournment**<br/>
 The meeting was adjourned at 1:10pm<br/>
+Minutes submitted by Paul Lane<br/>
+
+**Next Meeting**<br/>
+Wednesday, February 2, 2018 at Concordia University JSMB2.287
+
+## Meeting 4
+**Call to Order**<br/>
+The meeting was held at 12:00pm on February 2, 2018 at Concordia University JSMB2.287.<br/>
+
+**Attendees**<br/>
+Marlin Jayasekera, Paul Lane, Philippe Lorange, Nirmal Ranghawa, Fabrizio Rodin-Miron, Khang Zheng Ng, Rahimuz Zaman, Xing Zhao.<br/>
+
+**Open Issues**<br/>
+* Finalize and discuss any issues regarding the end of sprint 1
+* Merge remaining pull requests for sprint 1
+
+**Accomplished Actions**<br/>
+* All required pull requests have been merged
+* All issues regarding sprint 1 have been closed
+* Two additional issues have been moved forward to sprint 2
+
+**Adjournment**<br/>
+The meeting was adjourned at 12:50pm<br/>
 Minutes submitted by Paul Lane<br/>
 
 **Next Meeting**<br/>
