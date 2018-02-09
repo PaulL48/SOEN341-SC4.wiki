@@ -1,1 +1,1 @@
-[Project Website](pmlabs.ca)
+[Project Website](http://www.pmlabs.ca)
