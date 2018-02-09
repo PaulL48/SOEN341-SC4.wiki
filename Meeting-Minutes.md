@@ -5,6 +5,7 @@
 [Meeting 2](#meeting-2) on January 24, 2018<br/>
 [Meeting 3](#meeting-3) on January 31, 2018<br/>
 [Meeting 4](#meeting-4) on February 2, 2018<br/>
+[Meeting 5](#meeting-5) on February 7, 2018<br/>
 
 ## Meeting Minutes
 
@@ -106,6 +107,36 @@ Minutes submitted by Paul Lane<br/>
 
 **Next Meeting**<br/>
 Wednesday, February 7, 2018 at Concordia University H564
+
+## Meeting 5
+
+**Call to Order**<br/>
+The meeting was held at 12:00pm on February 7, 2018 at Concordia University LB451.<br/>
+
+**Attendees**<br/>
+Marlin Jayasekera, Paul Lane, Philippe Lorange, Fabrizio Rodin-Miron, Khang Zheng Ng, Xing Zhao.<br/>
+
+**Open Issues**<br/>
+* Present members' progress on assigned issues
+* Exchange questions regarding assigned work
+* Generate new issues for work which has been brought up
+* Decide on policy regarding branches which have been merged
+* Provide a crash course on back-end work in laravel
+
+**Accomplished Actions**<br/>
+* Questions regarding work were addressed
+* A policy for merged branches was decided: Merged branches will now be deleted.
+* The idea of API authorization via tokens was discussed
+* A source of UI elements was decided: www.fontawesome.com
+* Automating the demo server to update from master was discuessed
+* Initial database design was decided on
+
+**Adjournment**<br/>
+The meeting was adjourned at 1:05pm<br/>
+Minutes submitted by Paul Lane<br/>
+
+**Next Meeting**<br/>
+Friday, February 9, 2018 Location TBD
 
 
 
