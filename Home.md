@@ -1,1 +1,1 @@
-[Project Website](http://www.pmlabs.ca)
+The project demo website can be accessed through this [Project Link](http://www.pmlabs.ca)
