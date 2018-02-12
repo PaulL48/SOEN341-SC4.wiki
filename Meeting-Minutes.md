@@ -5,6 +5,8 @@
 [Meeting 2](#meeting-2) on January 24, 2018<br/>
 [Meeting 3](#meeting-3) on January 31, 2018<br/>
 [Meeting 4](#meeting-4) on February 2, 2018<br/>
+
+## Sprint 2
 [Meeting 5](#meeting-5) on February 7, 2018<br/>
 
 ## Meeting Minutes
@@ -107,6 +109,8 @@ Minutes submitted by Paul Lane<br/>
 
 **Next Meeting**<br/>
 Wednesday, February 7, 2018 at Concordia University H564
+
+## Sprint 2
 
 ## Meeting 5
 
