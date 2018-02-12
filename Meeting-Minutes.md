@@ -8,6 +8,7 @@
 
 ### Sprint 2
 [Meeting 5](#meeting-5) on February 7, 2018<br/>
+[Meeting 6](#meeting-6) on February 9, 2018<br/>
 
 ## Meeting Minutes
 
@@ -155,12 +156,14 @@ Marlin Jayasekera, Paul Lane, Philippe Lorange, Nirmal Ranghawa, Fabrizio Rodin-
 * Discuss individual difficulties regarding work done
 * Discuss deadlines for individual components
 * Share experience and address possible solutions to difficulties
+* Priority, risk and points are to be assigned to existing user stories
 
 **Accomplished Actions**<br/>
 * Final work for Sprint 2 was split up and distributed
 * Individual progress was assessed and accounted for
 * Some small problems were addressed by other members
 * An ultra short timeline was presented for the completion of tasks, followed by their integration
+* Priority, risk and points were assigned to existing user stories
 
 **Adjournment**<br/>
 The meeting was adjourned at 1:35pm<br/>
