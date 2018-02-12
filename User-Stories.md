@@ -21,5 +21,22 @@ Users that are registered on the website should be able to submit an answer to a
 ### Tracking:
 None yet
 
+## User Story 4
+### Voting on questions and answers
+Users that are registered on the website should be able to input whether they think the question is a good question or a bad question, or a good answer or bad answer by a simply voting system. Next to each question and answer maybe there could be some buttons which would be for up or down voting that particular thing.
+
+### Tracking:
+Voting front-end: [#27](/PaulL48/SOEN341-SC4/issues/27)<br/>
+Voting back-end: [#28](/PaulL48/SOEN341-SC4/issues/28)<br/>
+
+## User Story 5
+### Accepting answers
+Users that have posted questions on the site should be able to view answers to their questions and decide which answer best helped them. Once they decided, the accepted answer[#30](/PaulL48/SOEN341-SC4/issues/30)<br/>
+ would be able to be seen by all users that visit that questions.
+
+### Tracking:
+Accepting front-end: [#29](/PaulL48/SOEN341-SC4/issues/29)<br/>
+Accepting back-end: [#30](/PaulL48/SOEN341-SC4/issues/30)<br/>
+
 
 
