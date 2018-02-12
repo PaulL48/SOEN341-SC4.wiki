@@ -142,6 +142,33 @@ Minutes submitted by Paul Lane<br/>
 **Next Meeting**<br/>
 Friday, February 9, 2018 Location TBD
 
+## Meeting 6
+
+**Call to Order**<br/>
+The meeting was held at 1:00pm on February 9, 2018 at Concordia University JSMB Floor 2.<br/>
+
+**Attendees**<br/>
+Marlin Jayasekera, Paul Lane, Philippe Lorange, Nirmal Ranghawa, Fabrizio Rodin-Miron, Khang Zheng Ng, Rahimuz Zaman, Xing Zhao.<br/>
+
+**Open Issues**<br/>
+* Assign final work for Sprint 2
+* Discuss individual difficulties regarding work done
+* Discuss deadlines for individual components
+* Share experience and address possible solutions to difficulties
+
+**Accomplished Actions**<br/>
+* Final work for Sprint 2 was split up and distributed
+* Individual progress was assessed and accounted for
+* Some small problems were addressed by other members
+* An ultra short timeline was presented for the completion of tasks, followed by their integration
+
+**Adjournment**<br/>
+The meeting was adjourned at 1:35pm<br/>
+Minutes submitted by Paul Lane<br/>
+
+**Next Meeting**<br/>
+Friday, February 14th, 2018 Location TBD
+
 
 
 
