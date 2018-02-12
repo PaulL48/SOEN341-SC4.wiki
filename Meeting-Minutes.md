@@ -6,7 +6,7 @@
 [Meeting 3](#meeting-3) on January 31, 2018<br/>
 [Meeting 4](#meeting-4) on February 2, 2018<br/>
 
-## Sprint 2
+### Sprint 2
 [Meeting 5](#meeting-5) on February 7, 2018<br/>
 
 ## Meeting Minutes
