@@ -170,7 +170,7 @@ The meeting was adjourned at 1:35pm<br/>
 Minutes submitted by Paul Lane<br/>
 
 **Next Meeting**<br/>
-Friday, February 14th, 2018 Location TBD
+Wednesday, February 14th, 2018 Location: B-Annex, B-302 (2160 rue Bishop, Montreal, QC)
 
 
 
