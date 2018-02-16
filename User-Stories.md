@@ -34,7 +34,7 @@ Risk: Low<br/>
 Story Points: 3<br/>
 
 ### Tracking:
-None yet
+Displaying individual questions: [#44](/PaulL48/SOEN341-SC4/issues/44)<br/>
 
 ## User Story 4
 ### Voting on questions and answers
