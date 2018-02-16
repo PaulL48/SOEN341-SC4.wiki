@@ -9,7 +9,8 @@
 ### Sprint 2
 [Meeting 5](#meeting-5) on February 7, 2018<br/>
 [Meeting 6](#meeting-6) on February 9, 2018<br/>
-[Meeting 7](#meeting-6) on February 14, 2018<br/>
+[Meeting 7](#meeting-7) on February 14, 2018<br/>
+[Meeting 8](#meeting-8) on February 16, 2018<br/>
 
 ## Meeting Minutes
 
@@ -173,8 +174,7 @@ Minutes submitted by Paul Lane<br/>
 **Next Meeting**<br/>
 Wednesday, February 14th, 2018 Location: B-Annex, B-302 (2160 rue Bishop, Montreal, QC)
 
-
-## Meeting 6
+## Meeting 7
 
 **Call to Order**<br/>
 The meeting was held at 11:30am on February 14, 2018 at Concordia University B-Annex, B-302 (2160 rue Bishop, Montreal, QC)<br/>
@@ -196,6 +196,30 @@ Minutes submitted by Paul Lane<br/>
 
 **Next Meeting**<br/>
 Wednesday, February 16th, 2018 Location: Concordia University JSMB 2.445
+
+## Meeting 8
+
+**Call to Order**<br/>
+The meeting was held at 11:10am on February 16, 2018 at Concordia University JSMB 2.445<br/>
+
+**Attendees**<br/>
+Marlin Jayasekera, Paul Lane, Philippe Lorange, Nirmal Ranghawa, Fabrizio Rodin-Miron, Khang Zheng Ng, Rahimuz Zaman, Xing Zhao.<br/>
+
+**Open Issues**<br/>
+* Group collaboration to integrate components and commit work for user presentation
+* Exchange expertise to facilitate work
+* Add ability to view questions
+
+**Accomplished Actions**<br/>
+* Integration of individual work continued, but with many problems
+* Work-shopped on solving various problems and challenges
+
+**Adjournment**<br/>
+The meeting was adjourned at 12:50pm<br/>
+Minutes submitted by Paul Lane<br/>
+
+**Next Meeting**<br/>
+Wednesday, February 21st, 2018 Location: TBD
 
 
 
