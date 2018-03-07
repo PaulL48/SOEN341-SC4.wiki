@@ -12,6 +12,10 @@
 [Meeting 7](#meeting-7) on February 14, 2018<br/>
 [Meeting 8](#meeting-8) on February 16, 2018<br/>
 
+### Sprint 3
+[Meeting 9](#meeting-9) on February 21, 2018<br/>
+[Meeting 10](#meeting-10) on February 28, 2018<br/>
+
 ## Meeting Minutes
 
 ## Sprint 1
@@ -221,7 +225,32 @@ Minutes submitted by Paul Lane<br/>
 **Next Meeting**<br/>
 Wednesday, February 21st, 2018 Location: TBD
 
+## Sprint 3
 
+## Meeting 10
+
+**Call to Order**<br/>
+The meeting was held at 12:30am on February 28, 2018 at Concordia University LB-453 (Japan)<br/>
+
+**Attendees**<br/>
+Marlin Jayasekera, Paul Lane, Philippe Lorange, Nirmal Ranghawa, Fabrizio Rodin-Miron, Khang Zheng Ng, Rahimuz Zaman, Xing Zhao.<br/>
+
+**Open Issues**<br/>
+* Discuss work performed over the study break
+* Convene on breaking down work to finish sprint 2 (late)
+* Discuss work needed to complete sprint 3
+
+**Accomplished Actions**<br/>
+* New libraries added to project were briefly presented
+* Accomplished features were showcased by the developer (Fabrizio)
+* Page re-structure presented
+
+**Adjournment**<br/>
+The meeting was adjourned at 2:00pm<br/>
+Minutes submitted by Paul Lane<br/>
+
+**Next Meeting**<br/>
+Wednesday, March 2nd, 2018 Location: TBD
 
 
 
