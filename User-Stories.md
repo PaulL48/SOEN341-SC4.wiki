@@ -84,7 +84,7 @@ Users could ask a question using a bad wording or in an odd way, so there should
 
 ### Story Properties
 Priority: High<br/>
-Risk: Low<br/>
+Risk: Medium<br/>
 Story Points: 3<br/>
 
 ### Tracking:
