@@ -18,9 +18,11 @@ This test shows whether a user can post a question.<br/>
 Expected Result: The user can submit a question which will appear on the home page that others can answer.<br/><br/>
 User Steps:<br/>
 * The user logs into an account which takes them to the homepage
-* The user clicks on the "Ask a Question" button which takes them to a page with two text boxes
+* The user clicks on the "Ask a Question" button 
+* Then the user is taken to a page with two text boxes for question title and body
 * The user enters the question title and body in their respective text boxes
-* The user clicks the "Post your Question" button which takes them to the home page
+* The user clicks the "Post your Question" button 
+* Then the user is taken to the home page
 * The user observes that their question in the list of the question
 
 Actual Result: The user can submit a question and see their question on the homepage with the text that they input for the title.
