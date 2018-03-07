@@ -1,4 +1,4 @@
-## Index of Meetings
+## Index of User Stories
 
 ###  Sprint 2
 [User Story 1](#user-story-1): Create a question<br/>
