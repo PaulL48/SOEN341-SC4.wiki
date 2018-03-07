@@ -16,6 +16,7 @@
 [Meeting 9](#meeting-9) on February 21, 2018<br/>
 [Meeting 10](#meeting-10) on February 28, 2018<br/>
 [Meeting 11](#meeting-11) on March 2, 2018<br/>
+[Meeting 12](#meeting-12) on March 4, 2018<br/>
 
 ## Meeting Minutes
 
@@ -301,7 +302,29 @@ Minutes submitted by Paul Lane<br/>
 **Next Meeting**<br/>
 Wednesday, March 4, 2018 Location: Concordia Library
 
+## Meeting 12
 
+**Call to Order**<br/>
+The meeting was held at 12:00pm on March 4, 2018 at Concordia University Library<br/>
+
+**Attendees**<br/>
+Marlin Jayasekera, Paul Lane, Philippe Lorange, Nirmal Ranghawa, Khang Zheng Ng, Rahimuz Zaman, Xing Zhao.<br/>
+
+**Open Issues**<br/>
+* Work on project to try and finish sprint 2
+* Resolve any small issues that arise through locality of skill
+
+**Accomplished Actions**<br/>
+* A number of bugs were resolved
+* A number of improvements were made
+* Dev environments were fixed (not all)
+
+**Adjournment**<br/>
+The meeting was adjourned at 6:00pm<br/>
+Minutes submitted by Paul Lane<br/>
+
+**Next Meeting**<br/>
+Wednesday, March 7, 2018 Location: Concordia B-Annex
 
 
 
