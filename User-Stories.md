@@ -5,9 +5,10 @@
 [User Story 2](#user-story-2): Viewing questions<br/>
 [User Story 3](#user-story-3): Answering a question<br/>
 [User Story 4](#user-story-4): Voting on questions and answers<br/>
+[User Story 5](#user-story-5): Accepting an answer<br/>
 
 ### Sprint 3
-[User Story 5](#user-story-5): Suggesting a rewording of a question<br/>
+[User Story 6](#user-story-6): Suggesting a rewording of a question<br/>
 
 ## Sprint 2
 
@@ -64,8 +65,7 @@ Voting back-end: [#28](/PaulL48/SOEN341-SC4/issues/28)<br/>
 
 ## User Story 5
 ### Accepting answers
-Users that have posted questions on the site should be able to view answers to their questions and decide which answer best helped them. Once they decided, the accepted answer[#30](/PaulL48/SOEN341-SC4/issues/30)<br/>
- would be able to be seen by all users that visit that questions.
+Users that have posted questions on the site should be able to view answers to their questions and decide which answer best helped them. Once they decided, the accepted answer would be able to be seen by all users that visit that questions.
 
 ### Story Properties
 Priority: High<br/>
@@ -77,6 +77,18 @@ Accepting front-end: [#29](/PaulL48/SOEN341-SC4/issues/29)<br/>
 Accepting back-end: [#30](/PaulL48/SOEN341-SC4/issues/30)<br/>
 
 ## Sprint 3
+
+## User Story 6
+### Accepting answers
+Users could ask a question using a bad wording or in an odd way, so there should be a way for a user to suggest a rewording. Only the user who asked the question could see the suggestion and two buttons to accept or decline 
+
+### Story Properties
+Priority: High<br/>
+Risk: Low<br/>
+Story Points: 3<br/>
+
+### Tracking:
+Feature issue: [#69](/PaulL48/SOEN341-SC4/issues/69)<br/>
 
 
 
