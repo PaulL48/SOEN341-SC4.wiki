@@ -29,7 +29,19 @@ Actual Result: The user can submit a question and see their question on the home
 **PASSED**
 
 ## Acceptance Test 2
-### Create a Question
+### View a question
+This test shows whether a user can view a question.<br/>
+Expected Result: The user can click on a question title on the homepage and view the full question title, body and answers.<br/><br/>
+User Steps:<br/>
+* The user navigates to the homepage
+* The user clicks on one of the question titles displayed on the page
+* Then the user is taken to a page which displays the question title, body, the answers, the votes and whether an answer is accepted
+
+Actual Result: The user can click on a question and view the page containing all the details and answers to the question.<br/><br/>
+**PASSED**
+
+## Acceptance Test 3
+### 
 This test shows whether a user can post view a question.<br/>
 Expected Result: The user can click on a question title on the homepage and view the full question title, body and answers.<br/><br/>
 User Steps:<br/>
