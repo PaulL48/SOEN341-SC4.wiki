@@ -15,6 +15,7 @@
 ### Sprint 3
 [Meeting 9](#meeting-9) on February 21, 2018<br/>
 [Meeting 10](#meeting-10) on February 28, 2018<br/>
+[Meeting 11](#meeting-11) on March 2, 2018<br/>
 
 ## Meeting Minutes
 
@@ -272,6 +273,33 @@ Minutes submitted by Paul Lane<br/>
 
 **Next Meeting**<br/>
 Wednesday, March 2nd, 2018 Location: TBD
+
+## Meeting 11
+
+**Call to Order**<br/>
+The meeting was held at 10:20am on February 28, 2018 at Concordia University seventh floor<br/>
+The meeting was put on hold from 12:53 to 1:10 to meet with TA<br/>
+
+**Attendees**<br/>
+Marlin Jayasekera, Paul Lane, Philippe Lorange, Nirmal Ranghawa, Fabrizio Rodin-Miron, Khang Zheng Ng, Rahimuz Zaman, Xing Zhao.<br/>
+
+**Open Issues**<br/>
+* Try to resolve some developer environment problems
+* Discuss Redux structure and briefly demo it
+* Discuss plans for moving forward with sprint 2 (late)
+* Discuss potential feature for sprint 3 
+
+**Accomplished Actions**<br/>
+* A crunch meeting was planned for March 4 to attempt to finish sprint 2
+* A plan for individual developers to learn react was formed
+* Possible emergency alternative options were presented by the TA
+
+**Adjournment**<br/>
+The meeting was adjourned at 2:00pm<br/>
+Minutes submitted by Paul Lane<br/>
+
+**Next Meeting**<br/>
+Wednesday, March 4, 2018 Location: Concordia Library
 
 
 
