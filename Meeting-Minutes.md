@@ -227,6 +227,27 @@ Wednesday, February 21st, 2018 Location: TBD
 
 ## Sprint 3
 
+## Meeting 9
+
+**Call to Order**<br/>
+The meeting was held at 1:30am on February 21, 2018 virtually through discord<br/>
+
+**Attendees**<br/>
+Fabrizio Rodin-Miron, Rahimuz Zaman.<br/>
+
+**Open Issues**<br/>
+* Redux library was demoed and presented
+
+**Accomplished Actions**<br/>
+* The redux library was shown and demonstrated
+
+**Adjournment**<br/>
+The meeting was adjourned at 2:00pm<br/>
+Minutes submitted by Paul Lane<br/>
+
+**Next Meeting**<br/>
+Wednesday, February 28th, 2018 Location: LB-452 (Japan)<br/>
+
 ## Meeting 10
 
 **Call to Order**<br/>
