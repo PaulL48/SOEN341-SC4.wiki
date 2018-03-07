@@ -1,3 +1,16 @@
+## Index of Meetings
+
+###  Sprint 2
+[User Story 1](#user-story-1): Create a question<br/>
+[User Story 2](#user-story-2): Viewing questions<br/>
+[User Story 3](#user-story-3): Answering a question<br/>
+[User Story 4](#user-story-4): Voting on questions and answers<br/>
+
+### Sprint 3
+[User Story 5](#user-story-5): Suggesting a rewording of a question<br/>
+
+## Sprint 2
+
 ## User Story 1
 ### Creating a question
 Users that are registered on the website should be able to login and type up a question that they can't figure out. They can submit the question, then other users can see it so they can think of an answer.
@@ -62,6 +75,8 @@ Story Points: 3<br/>
 ### Tracking:
 Accepting front-end: [#29](/PaulL48/SOEN341-SC4/issues/29)<br/>
 Accepting back-end: [#30](/PaulL48/SOEN341-SC4/issues/30)<br/>
+
+## Sprint 3
 
 
 
