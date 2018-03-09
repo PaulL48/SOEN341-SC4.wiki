@@ -29,6 +29,45 @@ braces MUST go on the next line after the body.
 * Opening parentheses for control structures MUST NOT have a space after them,
 and closing parentheses for control structures MUST NOT have a space before.
 
+## 2.1. Basic Coding Standard
+* Code MUST follow all rules outlined in PSR-1.
+
+## 2.2. Files
+* All PHP files MUST use the Unix LF (linefeed) line ending.
+
+* All PHP files MUST end with a single blank line.
+
+* The closing ?> tag MUST be omitted from files containing only PHP.
+
+2.3. Lines
+* There MUST NOT be a hard limit on line length.
+
+* The soft limit on line length MUST be 120 characters; automated style checkers
+MUST warn but MUST NOT error at the soft limit.
+
+* Lines SHOULD NOT be longer than 80 characters; lines longer than that SHOULD
+be split into multiple subsequent lines of no more than 80 characters each.
+
+* There MUST NOT be trailing whitespace at the end of non-blank lines.
+
+* Blank lines MAY be added to improve readability and to indicate related
+blocks of code.
+
+* There MUST NOT be more than one statement per line.
+
+## 2.4. Indenting
+* Code MUST use an indent of 4 spaces, and MUST NOT use tabs for indenting.
+
+N.b.: Using only spaces, and not mixing spaces with tabs, helps to avoid
+problems with diffs, patches, history, and annotations. The use of spaces
+also makes it easy to insert fine-grained sub-indentation for inter-line
+alignment.
+
+## 2.5. Keywords and True/False/Null
+* PHP keywords MUST be in lower case.
+
+* The PHP constants true, false, and null MUST be in lower case.
+
 # ReactJS & Javascript
 
 Strings
