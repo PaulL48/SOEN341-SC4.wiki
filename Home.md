@@ -12,4 +12,4 @@ Clear rest api documentation for every back-end route.
 
 [Code coverage analytics](https://codeclimate.com/github/PaulL48/SOEN341-SC4)
 
-*Great analytics service to improve our code.
+Great analytics service to improve our code.
