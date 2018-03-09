@@ -326,6 +326,31 @@ Minutes submitted by Paul Lane<br/>
 **Next Meeting**<br/>
 Wednesday, March 7, 2018 Location: Concordia B-Annex
 
+## Meeting 13
+
+**Call to Order**<br/>
+The meeting was held at 10:30am on March 7, 2018 at Concordia University B-Annex<br/>
+
+**Attendees**<br/>
+Marlin Jayasekera, Paul Lane, Philippe Lorange, Nirmal Ranghawa, Fabrizio Rodin-Miron, Khang Zheng Ng, Rahimuz Zaman, Xing Zhao.<br/>
+
+**Open Issues**<br/>
+* Attempt to resolve sprint 2 bugs
+* Finish work on sprint 3 feature
+* Bring book-keeping up to date for minutes, TraviCI, and wikis
+
+**Accomplished Actions**<br/>
+* Sprint 2 bugs resolved!!
+* The sprint 3 feature work has continued
+* Documentation has been added
+
+**Adjournment**<br/>
+The meeting was adjourned at 6:00pm<br/>
+Minutes submitted by Paul Lane<br/>
+
+**Next Meeting**<br/>
+Friday, March 10, 2018 Location: Concordia JSMB second floor.
+
 
 
 
