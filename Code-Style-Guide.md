@@ -1,5 +1,5 @@
 # PHP
-1. Overview
+## 1. Overview
 * Code MUST follow a “coding style guide” PSR [PSR-1].
 
 * Code MUST use 4 spaces for indenting, not tabs.
