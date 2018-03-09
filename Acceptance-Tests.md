@@ -51,3 +51,29 @@ User Steps:<br/>
 
 Actual Result: The user can click on a question and view the page containing all the details and answers to the question.<br/><br/>
 **PASSED**
+
+## Acceptance Test 4
+###
+This test shows that a user can upvote/downvote on a question/answer, but only once. The user must also be logged in.
+<br/><br/>
+User Steps:<br/>
+* The logged-out user attempts to upvote or downvote on any question on the front page. No effect on votecount.
+* The logged-out user clicks on any question.
+* The logged-out user attempts to upvote or downvote on any answer. No effect on votecount.
+* The user logs into the website.
+* The user navigates on the webpage.
+* The user upvotes any question. The votecount increases by one.
+* The user tries upvoting again. The vote count should not change.
+* The user downvotes the question, which should return the vote count to the original amount.
+* The user downvotes again. The vote count reduces by one.
+* The user tries downvoting again, the vote count should not change.
+* The user clicks on any question.
+* The user upvotes any answer. The votecount increases by one.
+* The user tries upvoting again. The vote count should not change.
+* The user downvotes the answer, which should return the vote count to the original amount.
+* The user downvotes again. The vote count reduces by one.
+* The user tries downvoting again, the vote count should not change.
+
+Actual result: The user can only vote up or down once on any question/answer, and cannot do it while logged out.
+<br/><br/>
+**PASSED**
