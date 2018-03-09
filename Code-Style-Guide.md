@@ -39,7 +39,7 @@ and closing parentheses for control structures MUST NOT have a space before.
 
 * The closing ?> tag MUST be omitted from files containing only PHP.
 
-2.3. Lines
+## 2.3. Lines
 * There MUST NOT be a hard limit on line length.
 
 * The soft limit on line length MUST be 120 characters; automated style checkers
