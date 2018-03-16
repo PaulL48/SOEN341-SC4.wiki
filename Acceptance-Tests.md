@@ -10,7 +10,7 @@
 ### Sprint 3
 [Acceptance Test 6](#acceptance-test-6): Suggesting a rewording of a question<br/>
 
-### Sprint 2
+### Sprint 4
 
 ## Acceptance Test 1
 ### Create a Question
