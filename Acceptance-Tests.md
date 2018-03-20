@@ -77,3 +77,20 @@ User Steps:<br/>
 Actual result: The user can only vote up or down once on any question/answer, and cannot do it while logged out.
 <br/><br/>
 **PASSED**
+
+## Acceptance Test 5
+###
+This test shows that the user shall be able to accept only one answer to his or her question, without being able to accept another answer unless the original accepted answer is unaccepted.
+<br/><br/>
+User Story: 5
+
+|Step|Test Data|Expected Outcome|Actual Outcome|Notes|Status|
+|----|---------|----------------|--------------|-----|------|
+|1. As an existing user, click on sign-in and enter a valid email address and password|email address and password|The user is signed in successfully|The user is signed in successfully||Pass|
+|2. Click on a question written by the user with at least one answer, none of which are accepted|Question, array of answers|The question shall appear with a list of answers, none of which have the "Accepted" icon.|The question appears with a list of answers, none of which have the "Accepted" icon.||Pass|
+|3. Click the Accept Answer button next to the answer that should be accepted.|Answer 2|The button shall turn green| The button turns green||Pass|
+|4. Attempt to click the Accept Answer button next to another answer.|Answer 2|Nothing should happen.|Nothing happens.||Pass|
+|5. Click on the Accept Answer button once more on the answer that is already accepted.|Answer 1|The answer shall no longer be accepted.|The answer is no longer accepted.||Pass|
+|6. Click on the Accept Answer button on any other answer.|Answer 2|The answer shall be accepted.|The answer is accepted.||Pass|
+
+**PASSED**
