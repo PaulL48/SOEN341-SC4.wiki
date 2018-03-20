@@ -59,33 +59,29 @@ User Story: 3
 **PASSED**
 
 ## Acceptance Test 4
-###
-This test shows that a user can upvote/downvote on a question/answer, but only once. The user must also be logged in.
+### Voting on questions and answers
+This test shows that a user can upvote/downvote on a question/answer, but only once in either direction. The user must also be logged in.
 <br/><br/>
-User Steps:<br/>
-* The logged-out user attempts to upvote or downvote on any question on the front page. No effect on votecount.
-* The logged-out user clicks on any question.
-* The logged-out user attempts to upvote or downvote on any answer. No effect on votecount.
-* The user logs into the website.
-* The user navigates on the webpage.
-* The user upvotes any question. The votecount increases by one.
-* The user tries upvoting again. The vote count should not change.
-* The user downvotes the question, which should return the vote count to the original amount.
-* The user downvotes again. The vote count reduces by one.
-* The user tries downvoting again, the vote count should not change.
-* The user clicks on any question.
-* The user upvotes any answer. The votecount increases by one.
-* The user tries upvoting again. The vote count should not change.
-* The user downvotes the answer, which should return the vote count to the original amount.
-* The user downvotes again. The vote count reduces by one.
-* The user tries downvoting again, the vote count should not change.
+User Story: 4
 
-Actual result: The user can only vote up or down once on any question/answer, and cannot do it while logged out.
-<br/><br/>
+|Step|Test Data|Expected Outcome|Actual Outcome|Notes|Status|
+|----|---------|----------------|--------------|-----|------|
+|1. The logged-out user attempts to upvote or downvote on any question on the front page.||No effect on votecount.|No effect on votecount.||Pass|
+|2. The logged-out user clicks on any question.||The user is redirected to the question page|The user was redirected to the question page||Pass|
+|3. The logged-out user attempts to upvote or downvote on any answer.||No effect on votecount.|No effect on votecount.||Pass|
+|4. The user logs into the website.|Valid email and password|User is now logged in|User is now logged in||Pass|
+|5. The user upvotes any question.||The votecount increases by one.|The votecount increases by one.||Pass|
+|6. The user tries upvoting the same question again.||The votecount does not change.|The votecount does not change.||Pass|
+|7. The user downvotes the question||Shall return the vote count to the original amount.|Returned the vote count to the original amount.||Pass|
+|8. The user downvotes again.||The votecount reduces by one.|The votecount reduces by one.||Pass|
+|9. The user tries downvoting again||The vote count shall not change.|The vote count did not change||Pass|
+|10. The user clicks on any question.||The user is redirected to the question page|The user was redirected to the question page||Pass|
+|11. Steps 5-9 are performed on any answer to the question.||The same limit of one upvote/downvote shall apply|The same limit of one upvote/downvote did apply||Pass|
+
 **PASSED**
 
 ## Acceptance Test 5
-###
+### Accepting an answer
 This test shows that the user shall be able to accept only one answer to his or her question, without being able to accept another answer unless the original accepted answer is unaccepted.
 <br/><br/>
 User Story: 5
@@ -98,5 +94,21 @@ User Story: 5
 |4. Attempt to click the Accept Answer button next to another answer.|Answer 2|Nothing should happen.|Nothing happens.||Pass|
 |5. Click on the Accept Answer button once more on the answer that is already accepted.|Answer 1|The answer shall no longer be accepted.|The answer is no longer accepted.||Pass|
 |6. Click on the Accept Answer button on any other answer.|Answer 2|The answer shall be accepted.|The answer is accepted.||Pass|
+
+**PASSED**
+
+## Acceptance Test 6
+### Suggesting a rewording of a question
+This test shows that the user shall be able to suggest an edit to an a question with no accepted answer, and the original author shall be able to accept or decline the suggestion.
+<br/><br/>
+User Story: 6
+
+|Step|Test Data|Expected Outcome|Actual Outcome|Notes|Status|
+|----|---------|----------------|--------------|-----|------|
+|1. Click on a question written by another user with no accepted answers|Question, array of answers|The user is redirected to the Question Page|The user is redirected to the Question Page||Pass|
+|3. A suggestion box is present under the question, the user enters a suggestion and clicks the Suggest button|Suggestion string|The suggestion shall appear under the question|The suggestion appears under the question.|Pass|
+|4. The author of the question logs in|Valid email and password|The user is redirected to the home page|The user is redirected to the home page.||Pass|
+|5. The author of the question clicks on the question with the pending suggestion from the homepage.||The user is redirected to the Question Page, where the suggestion is present with an Accept and a Decline button.|The user is redirected to the Question Page, where the suggestion is present with an Accept and a Decline button.||Pass|
+|6. The author clicks the accept or decline button.||If the Accept button is pressed, the question shall become the suggestion and the suggestion shall disappear. If the Decline button is pressed, the question shall remain the same and the suggestion shall disappear.|If the Accept button is pressed, the question becomes the suggestion and the suggestion disappears. If the Decline button is pressed, the question remains the same and the suggestion disappears.||Pass|
 
 **PASSED**
