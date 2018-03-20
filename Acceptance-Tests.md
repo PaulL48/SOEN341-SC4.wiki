@@ -44,15 +44,18 @@ User Story: 2
 **PASSED**
 
 ## Acceptance Test 3
-### 
-This test shows whether a user can post view a question.<br/>
-Expected Result: The user can click on a question title on the homepage and view the full question title, body and answers.<br/><br/>
-User Steps:<br/>
-* The user navigates to the homepage
-* The user clicks on one of the question titles displayed on the page
-* Then the user is taken to a page which displays the question title, body, the answers, the votes and whether an answer is accepted
+### Answer a question
+This test shows that a user can answer a question that is not his own.
+<br/><br/>
+User Story: 3
 
-Actual Result: The user can click on a question and view the page containing all the details and answers to the question.<br/><br/>
+|Step|Test Data|Expected Outcome|Actual Outcome|Notes|Status|
+|----|---------|----------------|--------------|-----|------|
+|1. The logged-in user clicks on a question that is not his own|Question ID|The user is redirected to the Question Page|The user was redirected to the Question Page|The question does not yet have an accepted answer|Pass|
+|2. The user types his/her answer in the answer box below the question|String, answer|The text box is populated with the answer|The text box is populated with the answer||Pass|
+|3. The user presses the button to submit his/her answer||The answer appears under the question|The answer appeared under the question||Pass|
+|4. The user repeats steps 1-3, but with a question he/she wrote him/herself.||A pop-up shall appear telling the user they cannot answer their own question|A pop-up appeared telling the user they cannot answer their own question.||Pass|
+
 **PASSED**
 
 ## Acceptance Test 4
