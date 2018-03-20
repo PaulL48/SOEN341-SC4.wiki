@@ -14,18 +14,19 @@
 
 ## Acceptance Test 1
 ### Create a Question
-This test shows whether a user can post a question.<br/>
-Expected Result: The user can submit a question which will appear on the home page that others can answer.<br/><br/>
-User Steps:<br/>
-* The user logs into an account which takes them to the homepage
-* The user clicks on the "Ask a Question" button 
-* Then the user is taken to a page with two text boxes for question title and body
-* The user enters the question title and body in their respective text boxes
-* The user clicks the "Post your Question" button 
-* Then the user is taken to the home page
-* The user observes that their question in the list of the question
+This test shows whether a user can write and post a question when logged in.
+<br/><br/>
+User Story: 1
 
-Actual Result: The user can submit a question and see their question on the homepage with the text that they input for the title.<br/><br/>
+|Step|Test Data|Expected Outcome|Actual Outcome|Notes|Status|
+|----|---------|----------------|--------------|-----|------|
+|1. The user logs into an account which takes them to the homepage|Valid email and password|The user is logged in|The user is logged in||Pass|
+|2. The user clicks on the "Ask a Question" button||Redirects the user to the Ask a Question page.|Redirected the user to the Ask a Question page.||Pass|
+|3. Then the user is taken to a page with two text boxes for question title and body|Title and body fields|The fields can be modified by the user.|The fields can be modified by the user.||Pass|
+|4. The user enters the question title and body in their respective text boxes|Title and body strings|The user can enter the title and body of his or her question.|The user can enter the title and body of his or her question.||Pass|
+|5. The user clicks the "Post your Question" button||The question gets posted|The question gets posted||Pass|
+|6. The user is taken to the home page||The user gets redirected to the home page, where the question appears|The user got redirected to the home page, where the question appears.||Pass|
+
 **PASSED**
 
 ## Acceptance Test 2
