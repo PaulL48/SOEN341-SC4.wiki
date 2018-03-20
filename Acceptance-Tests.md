@@ -31,14 +31,16 @@ User Story: 1
 
 ## Acceptance Test 2
 ### View a question
-This test shows whether a user can view a question.<br/>
-Expected Result: The user can click on a question title on the homepage and view the full question title, body and answers.<br/><br/>
-User Steps:<br/>
-* The user navigates to the homepage
-* The user clicks on one of the question titles displayed on the page
-* Then the user is taken to a page which displays the question title, body, the answers, the votes and whether an answer is accepted
+This test shows whether a user can view a question.
+<br/><br/>
+User Story: 2
 
-Actual Result: The user can click on a question and view the page containing all the details and answers to the question.<br/><br/>
+|Step|Test Data|Expected Outcome|Actual Outcome|Notes|Status|
+|----|---------|----------------|--------------|-----|------|
+|1. The user navigates to the homepage||Directs user to the Home Page|Directed user to the Home Page|Allows guest users|Pass|
+|2. The user clicks on one of the question titles displayed on the page||Directs user to the Question Page|Directed user to the Question Page|Allows guest users|Pass|
+|3. The user is taken to a page with the Question details|Question ID|Displays the question title, body, the answers, the votes and whether an answer is accepted.|Displayed the question title, body, the answers, the votes and whether an answer is accepted.||Pass|
+
 **PASSED**
 
 ## Acceptance Test 3
