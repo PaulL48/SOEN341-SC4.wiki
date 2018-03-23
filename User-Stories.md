@@ -1,5 +1,10 @@
 ## Index of User Stories
 
+### Sprint 1
+[User Story 1](#user-story-1): Framework works  
+[User Story 2](#user-story-2): User registration
+[User Story 3](#user-story-3): User login
+
 ###  Sprint 2
 [User Story 1](#user-story-1): Create a question<br/>
 [User Story 2](#user-story-2): Viewing questions<br/>
@@ -7,8 +12,13 @@
 [User Story 4](#user-story-4): Voting on questions and answers<br/>
 [User Story 5](#user-story-5): Accepting an answer<br/>
 
+
 ### Sprint 3
 [User Story 6](#user-story-6): Suggesting a rewording of a question<br/>
+[User Story #](#user-story-#): 
+
+### Sprint 4
+
 
 ## Sprint 2
 
