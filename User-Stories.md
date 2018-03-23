@@ -2,7 +2,7 @@
 
 ### Sprint 1
 [User Story 1](#user-story-1): Framework works  
-[User Story 2](#user-story-2): User registration
+[User Story 2](#user-story-2): User registration  
 [User Story 3](#user-story-3): User login
 
 ###  Sprint 2
