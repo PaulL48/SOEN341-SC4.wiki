@@ -15,7 +15,6 @@
 
 ### Sprint 3
 [User Story 6](#user-story-6): Suggesting a rewording of a question<br/>
-[User Story #](#user-story-#): 
 
 ### Sprint 4
 
