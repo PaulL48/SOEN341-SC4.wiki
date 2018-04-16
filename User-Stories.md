@@ -100,7 +100,7 @@ Story Points: 3<br/>
 Voting front-end: [#27](/PaulL48/SOEN341-SC4/issues/27)<br/>
 Voting back-end: [#28](/PaulL48/SOEN341-SC4/issues/28)<br/>
 
-## User Story 8: Accepting answers
+## User Story 8: Accepting an answer
 Users that have posted questions on the site should be able to view answers to their questions and decide which answer best helped them. Once they decided, the accepted answer would be able to be seen by all users that visit that questions.
 
 ### Story Properties
