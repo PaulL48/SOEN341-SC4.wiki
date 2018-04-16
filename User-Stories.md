@@ -53,7 +53,7 @@ Story Points:
 
 # Sprint 2
 
-## User Story 4: Creating a question
+## User Story 4: Create a question
 Users that are registered on the website should be able to login and type up a question that they can't figure out. They can submit the question, then other users can see it so they can think of an answer.
 
 ### Story Properties
