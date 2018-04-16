@@ -14,7 +14,7 @@
 
 
 ### Sprint 3
-[User Story 9](#user-story-9-suggesting-a-rewording-of-a-question): Suggesting a rewording of a question<br/>
+[User Story 9](#user-story-9-suggest-a-rewording-of-a-question): Suggest a rewording of a question<br/>
 
 ### Sprint 4
 [User Story 10](#user-story-10-filter-questions-by-title-on-homepage): Filter questions by title on homepage  
@@ -114,7 +114,7 @@ Accepting back-end: [#30](/PaulL48/SOEN341-SC4/issues/30)<br/>
 
 # Sprint 3
 
-## User Story 9: Suggesting a Rewording
+## User Story 9: Suggest a Rewording of a question
 Users could ask a question using a bad wording or in an odd way, so there should be a way for a user to suggest a rewording. Only the user who asked the question could see the suggestion and two buttons to accept or decline 
 
 ### Story Properties
