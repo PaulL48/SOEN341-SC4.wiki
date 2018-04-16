@@ -6,20 +6,22 @@
 [User Story 3](#user-story-3): User login
 
 ###  Sprint 2
-[User Story 1](#user-story-1): Create a question<br/>
-[User Story 2](#user-story-2): Viewing questions<br/>
-[User Story 3](#user-story-3): Answering a question<br/>
-[User Story 4](#user-story-4): Voting on questions and answers<br/>
-[User Story 5](#user-story-5): Accepting an answer<br/>
+[User Story 4](#user-story-4): Create a question<br/>
+[User Story 5](#user-story-5): Viewing questions<br/>
+[User Story 6](#user-story-6): Answering a question<br/>
+[User Story 7](#user-story-7): Voting on questions and answers<br/>
+[User Story 8](#user-story-8): Accepting an answer<br/>
 
 
 ### Sprint 3
-[User Story 6](#user-story-6): Suggesting a rewording of a question<br/>
+[User Story 9](#user-story-9): Suggesting a rewording of a question<br/>
 
 ### Sprint 4
+[User Story 10](#user-story-10): Filter questions by title on homepage  
 
+# Sprint 1
 
-## Sprint 2
+# Sprint 2
 
 ## User Story 1
 ### Creating a question
@@ -85,7 +87,7 @@ Story Points: 3<br/>
 Accepting front-end: [#29](/PaulL48/SOEN341-SC4/issues/29)<br/>
 Accepting back-end: [#30](/PaulL48/SOEN341-SC4/issues/30)<br/>
 
-## Sprint 3
+# Sprint 3
 
 ## User Story 6
 ### Suggesting a Rewording
@@ -98,6 +100,8 @@ Story Points: 3<br/>
 
 ### Tracking:
 Feature issue: [#69](/PaulL48/SOEN341-SC4/issues/69)<br/>
+
+# Sprint 4
 
 
 
