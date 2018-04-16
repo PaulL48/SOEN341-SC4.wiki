@@ -38,9 +38,9 @@ Story Points: 3
 When on the website, I want to be able to create a profile for myself that uses a password.
 
 ### Story Properties
-Priority:  
-Risk:  
-Story Points:  
+Priority: High  
+Risk: Medium  
+Story Points: 6  
 
 ### Tracking:
 [#23](/PaulL48/SOEN341-SC4/issues/23)  
@@ -50,9 +50,9 @@ Story Points:
 When on the website and after I've created a profile, I want to be able to log in to the profile and browse the website as a logged in user.
 
 ### Story Properties
-Priority:  
-Risk:  
-Story Points:  
+Priority: High  
+Risk: Medium  
+Story Points: 3  
 
 ### Tracking:
 [#33](/PaulL48/SOEN341-SC4/issues/33)  
