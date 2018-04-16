@@ -22,8 +22,7 @@
 # Sprint 1
 
 ## User Story 1: Framework works 
-
-**FILL ME** 
+I want to see a generic home page for a website
 
 ### Story Properties
 Priority: High  
@@ -36,8 +35,7 @@ Story Points: 3
 [#35](/PaulL48/SOEN341-SC4/issues/35)  
 
 ## User Story 2: User registration
-
-**FILL ME** 
+When on the website, I want to be able to create a profile for myself that uses a password.
 
 ### Story Properties
 Priority:  
@@ -49,8 +47,7 @@ Story Points:
 [#24](/PaulL48/SOEN341-SC4/issues/24)  
 
 ## User Story 3: User login 
-
-**FILL ME** 
+When on the website and after I've created a profile, I want to be able to log in to the profile and browse the website as a logged in user.
 
 ### Story Properties
 Priority:  
