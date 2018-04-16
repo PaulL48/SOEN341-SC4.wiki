@@ -71,8 +71,10 @@ Risk: Low<br/>
 Story Points: 3<br/>
 
 ### Tracking:
-Question submission front-end: [#25](/PaulL48/SOEN341-SC4/issues/25)<br/>
-Question submission back-end: [#26](/PaulL48/SOEN341-SC4/issues/26)<br/>
+[#25](/PaulL48/SOEN341-SC4/issues/25)  
+[#26](/PaulL48/SOEN341-SC4/issues/26)  
+[#50](/PaulL48/SOEN341-SC4/issues/50)  
+[#108](/PaulL48/SOEN341-SC4/issues/108)  
 
 ## User Story 5: Viewing questions
 When you go to the website, the front page should have a list of the most recent questions and when the title of one of the questions is clicked, we should see a page with the body of the question.
@@ -83,8 +85,12 @@ Risk: Medium<br/>
 Story Points: 3<br/>
 
 ### Tracking:
-Home page front-end: [#23](/PaulL48/SOEN341-SC4/issues/23)<br/>
-Home page back-end: [#24](/PaulL48/SOEN341-SC4/issues/24)<br/>
+[#23](/PaulL48/SOEN341-SC4/issues/23)  
+[#24](/PaulL48/SOEN341-SC4/issues/24)  
+[#44](/PaulL48/SOEN341-SC4/issues/44)  
+[#70](/PaulL48/SOEN341-SC4/issues/70)  
+[#76](/PaulL48/SOEN341-SC4/issues/76)  
+[#80](/PaulL48/SOEN341-SC4/issues/80)
 
 ## User Story 6: Answering a question
 Users that are registered on the website should be able to submit an answer to a question. When they go to the home page, they can click on one of the questions and a box will be there to submit an answer to it below the body of the question.
@@ -95,7 +101,10 @@ Risk: Low<br/>
 Story Points: 3<br/>
 
 ### Tracking:
-Displaying individual questions: [#44](/PaulL48/SOEN341-SC4/issues/44)<br/>
+[#25](/PaulL48/SOEN341-SC4/issues/25)  
+[#26](/PaulL48/SOEN341-SC4/issues/26)  
+[#44](/PaulL48/SOEN341-SC4/issues/44)  
+
 
 ## User Story 7: Voting on questions and answers
 Users that are registered on the website should be able to input whether they think the question is a good question or a bad question, or a good answer or bad answer by a simply voting system. Next to each question and answer maybe there could be some buttons which would be for up or down voting that particular thing.
@@ -106,8 +115,12 @@ Risk: Low<br/>
 Story Points: 3<br/>
 
 ### Tracking:
-Voting front-end: [#27](/PaulL48/SOEN341-SC4/issues/27)<br/>
-Voting back-end: [#28](/PaulL48/SOEN341-SC4/issues/28)<br/>
+[#27](/PaulL48/SOEN341-SC4/issues/27)<br/>
+[#28](/PaulL48/SOEN341-SC4/issues/28)<br/>
+[#58](/PaulL48/SOEN341-SC4/issues/58)  
+[#60](/PaulL48/SOEN341-SC4/issues/60)  
+[#64](/PaulL48/SOEN341-SC4/issues/64)  
+[#65](/PaulL48/SOEN341-SC4/issues/65)  
 
 ## User Story 8: Accepting an answer
 Users that have posted questions on the site should be able to view answers to their questions and decide which answer best helped them. Once they decided, the accepted answer would be able to be seen by all users that visit that questions.
@@ -118,8 +131,8 @@ Risk: Low<br/>
 Story Points: 3<br/>
 
 ### Tracking:
-Accepting front-end: [#29](/PaulL48/SOEN341-SC4/issues/29)<br/>
-Accepting back-end: [#30](/PaulL48/SOEN341-SC4/issues/30)<br/>
+[#29](/PaulL48/SOEN341-SC4/issues/29)  
+[#30](/PaulL48/SOEN341-SC4/issues/30)  
 
 # Sprint 3
 
@@ -132,7 +145,8 @@ Risk: Medium<br/>
 Story Points: 3<br/>
 
 ### Tracking:
-Feature issue: [#69](/PaulL48/SOEN341-SC4/issues/69)<br/>
+[#69](/PaulL48/SOEN341-SC4/issues/69)  
+[#102](/PaulL48/SOEN341-SC4/issues/102)
 
 # Sprint 4
 
@@ -146,6 +160,6 @@ Risk:
 Story Points:  
 
 ### Tracking:
-Feature issue: 
+[#95](/PaulL48/SOEN341-SC4/issues/95)   
 
 
