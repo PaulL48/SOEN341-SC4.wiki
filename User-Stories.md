@@ -26,12 +26,14 @@
 **FILL ME** 
 
 ### Story Properties
-Priority:  
-Risk:  
-Story Points:  
+Priority: High  
+Risk: Medium  
+Story Points: 3  
 
 ### Tracking:
-Feature issue: [#69](/PaulL48/SOEN341-SC4/issues/69)<br/>
+[#10](/PaulL48/SOEN341-SC4/issues/10)  
+[#18](/PaulL48/SOEN341-SC4/issues/18)  
+[#35](/PaulL48/SOEN341-SC4/issues/35)  
 
 ## User Story 2: User registration
 
@@ -42,6 +44,10 @@ Priority:
 Risk:  
 Story Points:  
 
+### Tracking:
+[#23](/PaulL48/SOEN341-SC4/issues/23)  
+[#24](/PaulL48/SOEN341-SC4/issues/24)  
+
 ## User Story 3: User login 
 
 **FILL ME** 
@@ -50,6 +56,9 @@ Story Points:
 Priority:  
 Risk:  
 Story Points:  
+
+### Tracking:
+[#33](/PaulL48/SOEN341-SC4/issues/33)  
 
 # Sprint 2
 
