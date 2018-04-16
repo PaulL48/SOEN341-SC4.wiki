@@ -21,9 +21,42 @@
 
 # Sprint 1
 
+## User Story 1
+### Framework works 
+
+**FILL ME** 
+
+### Story Properties
+Priority:  
+Risk:  
+Story Points:  
+
+### Tracking:
+Feature issue: [#69](/PaulL48/SOEN341-SC4/issues/69)<br/>
+
+## User Story 2
+### Framework works 
+
+**FILL ME** 
+
+### Story Properties
+Priority:  
+Risk:  
+Story Points:  
+
+## User Story 3
+### Framework works 
+
+**FILL ME** 
+
+### Story Properties
+Priority:  
+Risk:  
+Story Points:  
+
 # Sprint 2
 
-## User Story 1
+## User Story 4
 ### Creating a question
 Users that are registered on the website should be able to login and type up a question that they can't figure out. They can submit the question, then other users can see it so they can think of an answer.
 
@@ -36,7 +69,7 @@ Story Points: 3<br/>
 Question submission front-end: [#25](/PaulL48/SOEN341-SC4/issues/25)<br/>
 Question submission back-end: [#26](/PaulL48/SOEN341-SC4/issues/26)<br/>
 
-## User Story 2
+## User Story 5
 ### Viewing questions
 When you go to the website, the front page should have a list of the most recent questions and when the title of one of the questions is clicked, we should see a page with the body of the question.
 
@@ -49,7 +82,7 @@ Story Points: 3<br/>
 Home page front-end: [#23](/PaulL48/SOEN341-SC4/issues/23)<br/>
 Home page back-end: [#24](/PaulL48/SOEN341-SC4/issues/24)<br/>
 
-## User Story 3
+## User Story 6
 ### Answering a question
 Users that are registered on the website should be able to submit an answer to a question. When they go to the home page, they can click on one of the questions and a box will be there to submit an answer to it below the body of the question.
 
@@ -61,7 +94,7 @@ Story Points: 3<br/>
 ### Tracking:
 Displaying individual questions: [#44](/PaulL48/SOEN341-SC4/issues/44)<br/>
 
-## User Story 4
+## User Story 7
 ### Voting on questions and answers
 Users that are registered on the website should be able to input whether they think the question is a good question or a bad question, or a good answer or bad answer by a simply voting system. Next to each question and answer maybe there could be some buttons which would be for up or down voting that particular thing.
 
@@ -74,7 +107,7 @@ Story Points: 3<br/>
 Voting front-end: [#27](/PaulL48/SOEN341-SC4/issues/27)<br/>
 Voting back-end: [#28](/PaulL48/SOEN341-SC4/issues/28)<br/>
 
-## User Story 5
+## User Story 8
 ### Accepting answers
 Users that have posted questions on the site should be able to view answers to their questions and decide which answer best helped them. Once they decided, the accepted answer would be able to be seen by all users that visit that questions.
 
@@ -89,7 +122,7 @@ Accepting back-end: [#30](/PaulL48/SOEN341-SC4/issues/30)<br/>
 
 # Sprint 3
 
-## User Story 6
+## User Story 9
 ### Suggesting a Rewording
 Users could ask a question using a bad wording or in an odd way, so there should be a way for a user to suggest a rewording. Only the user who asked the question could see the suggestion and two buttons to accept or decline 
 
@@ -103,5 +136,16 @@ Feature issue: [#69](/PaulL48/SOEN341-SC4/issues/69)<br/>
 
 # Sprint 4
 
+## User Story 10
+### Suggesting a Rewording
+Users could ask a question using a bad wording or in an odd way, so there should be a way for a user to suggest a rewording. Only the user who asked the question could see the suggestion and two buttons to accept or decline 
+
+### Story Properties
+Priority: High<br/>
+Risk: Medium<br/>
+Story Points: 3<br/>
+
+### Tracking:
+Feature issue: [#69](/PaulL48/SOEN341-SC4/issues/69)<br/>
 
 
