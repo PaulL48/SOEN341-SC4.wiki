@@ -2,22 +2,22 @@
 
 ### Sprint 1
 [User Story 1](#user-story-1-framework-works): Framework works  
-[User Story 2](#user-story-2): User registration  
-[User Story 3](#user-story-3): User login
+[User Story 2](#user-story-2-user-registration): User registration  
+[User Story 3](#user-story-3-user-login): User login
 
 ###  Sprint 2
-[User Story 4](#user-story-4): Create a question<br/>
-[User Story 5](#user-story-5): Viewing questions<br/>
-[User Story 6](#user-story-6): Answering a question<br/>
-[User Story 7](#user-story-7): Voting on questions and answers<br/>
-[User Story 8](#user-story-8): Accepting an answer<br/>
+[User Story 4](#user-story-4-create-a-question): Create a question<br/>
+[User Story 5](#user-story-5-viewing-questions): Viewing questions<br/>
+[User Story 6](#user-story-6-answering-a-question): Answering a question<br/>
+[User Story 7](#user-story-7-voting-on-questions-and-answers): Voting on questions and answers<br/>
+[User Story 8](#user-story-8-accepting-an-answer): Accepting an answer<br/>
 
 
 ### Sprint 3
-[User Story 9](#user-story-9): Suggesting a rewording of a question<br/>
+[User Story 9](#user-story-9-suggesting-a-rewording-of-a-question): Suggesting a rewording of a question<br/>
 
 ### Sprint 4
-[User Story 10](#user-story-10): Filter questions by title on homepage  
+[User Story 10](#user-story-10-filter-questions-by-title-on-homepage): Filter questions by title on homepage  
 
 # Sprint 1
 
