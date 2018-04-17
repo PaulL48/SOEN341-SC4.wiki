@@ -17,7 +17,14 @@
 [Meeting 10](#meeting-10) on February 28, 2018<br/>
 [Meeting 11](#meeting-11) on March 2, 2018<br/>
 [Meeting 12](#meeting-12) on March 4, 2018<br/>
-[Meeting 13](#meeting-13) on March 9, 2018<br/>
+[Meeting 13](#meeting-13) on March 7, 2018<br/>
+
+### Sprint 4
+[Meeting 14](#meeting-14) on March 10, 2018<br/>
+[Meeting 15](#meeting-15) on March 14, 2018<br/>
+[Meeting 16](#meeting-16) on March 16, 2018<br/>
+[Meeting 17](#meeting-17) on March 21, 2018<br/>
+[Meeting 18](#meeting-18) on March 23, 2018<br/>
 
 ## Meeting Minutes
 
@@ -352,6 +359,121 @@ Minutes submitted by Paul Lane<br/>
 **Next Meeting**<br/>
 Friday, March 10, 2018 Location: Concordia JSMB second floor.
 
+## Meeting 14
 
+**Call to Order**<br/>
+The meeting was held at 11:30am on March 10, 2018 at Concordia University B-Annex<br/>
 
+**Attendees**<br/>
+Marlin Jayasekera, Paul Lane, Philippe Lorange, Nirmal Ranghawa, Fabrizio Rodin-Miron, Khang Zheng Ng, Rahimuz Zaman, Xing Zhao.<br/>
 
+**Open Issues**<br/>
+* Plan and allocate work for sprint 4 (late)
+* Start working on unit testing
+* Address bugs that appeared after sprint 3
+* Discuss potential small features for sprint 4
+
+**Accomplished Actions**<br/>
+* Issues were created and assigned for sprint 4
+* Unit testing work was accomplished
+* a preliminary search feature prototype was accomplished
+
+**Adjournment**<br/>
+The meeting was adjourned at 1:30pm<br/>
+Minutes submitted by Paul Lane<br/>
+
+**Next Meeting**<br/>
+Friday, March 14, 2018 Location: TBA.
+
+## Meeting 15
+
+**Call to Order**<br/>
+The meeting was held at 12:00pm on March 14, 2018 at Concordia University H564<br/>
+
+**Attendees**<br/>
+Marlin Jayasekera, Paul Lane, Philippe Lorange, Nirmal Ranghawa, Fabrizio Rodin-Miron, Khang Zheng Ng, Rahimuz Zaman, Xing Zhao.<br/>
+
+**Open Issues**<br/>
+* Continue work on unit tests
+* Refine search feature
+* Fix latent bugs
+
+**Accomplished Actions**<br/>
+* Work on bugs continued
+* Unit tests were discussed and implemented in React and PHP
+
+**Adjournment**<br/>
+The meeting was adjourned at 1:15pm<br/>
+Minutes submitted by Paul Lane<br/>
+
+**Next Meeting**<br/>
+Friday, March 16, 2018 Location: TBA.
+
+## Meeting 16
+
+**Call to Order**<br/>
+The meeting was held at 1:00pm on March 16, 2018 at Concordia University H564<br/>
+
+**Attendees**<br/>
+Marlin Jayasekera, Paul Lane, Philippe Lorange, Nirmal Ranghawa, Fabrizio Rodin-Miron, Khang Zheng Ng, Rahimuz Zaman, Xing Zhao.<br/>
+
+**Open Issues**<br/>
+* Review tasks to be completed before sprint 4
+* Attempt to integrate React testing into code climate
+* Attempt to increase test coverage
+
+**Accomplished Actions**<br/>
+* More tests were added
+* A potential notification feature was put on hold
+* Fixing a borken reference in index.js
+
+**Adjournment**<br/>
+The meeting was adjourned at 2:15pm<br/>
+Minutes submitted by Paul Lane<br/>
+
+**Next Meeting**<br/>
+Friday, March 21, 2018 Location: TBA.
+
+## Meeting 17
+
+**Call to Order**<br/>
+The meeting was held at 12:00pm on March 21, 2018 at Concordia University B-Annex<br/>
+
+**Attendees**<br/>
+Marlin Jayasekera, Paul Lane, Philippe Lorange, Nirmal Ranghawa, Fabrizio Rodin-Miron, Khang Zheng Ng, Rahimuz Zaman, Xing Zhao.<br/>
+
+**Open Issues**<br/>
+* Discuss security of the suggestion feature
+* Discuss removal of anonymous suggestions
+* Discuss csrf token and its associated bugs
+
+**Accomplished Actions**<br/>
+* Removed anonymous suggestions
+* Researched the csrf token
+
+**Adjournment**<br/>
+The meeting was adjourned at 1:15pm<br/>
+Minutes submitted by Paul Lane<br/>
+
+**Next Meeting**<br/>
+Friday, March 23, 2018 Location: TBA.
+
+## Meeting 18
+
+**Call to Order**<br/>
+The meeting was held at 12:00pm on March 23, 2018 at Concordia University B-Annex<br/>
+
+**Attendees**<br/>
+Marlin Jayasekera, Paul Lane, Philippe Lorange, Nirmal Ranghawa, Fabrizio Rodin-Miron, Khang Zheng Ng, Rahimuz Zaman, Xing Zhao.<br/>
+
+**Open Issues**<br/>
+* Discussing improving UI
+* Discuss domain problems and domain service provider
+
+**Accomplished Actions**<br/>
+* Added some improved UIs
+* Fixing some problems with the service provider
+
+**Adjournment**<br/>
+The meeting was adjourned at 1:43pm<br/>
+Minutes submitted by Paul Lane<br/>
